@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <header>
+    <h1 id="title">Pesquisa de Satisfação de um Jogo
+    </h1>
+    <p id="description">Ajuda-nos a melhorar os servidores e a qualidade do jogo!
+    </p> 
+    </header>
+
+    <main>
+
+    <form id="survey-form">
+    <label for="name"id="name-label">
+      <p>Username:</p>
+    </label>
+    <input required id="name" type="text" placeholder="Ex. Nionee123">
+    <label for="email" id="email-label">
+      <p>Email associado:</p>
+    </label>
+    <input required id="email" type="email" placeholder="exemplo@gmail.com">
+    <label for="number" id="number-label">
+      <p> Idade:</p>
+    </label>
+    <input required id="number" type="number" min="8" max="100"placeholder="10">
+      <p>Em que Plataforma se encontra:</p>
+
+    <select id="dropdown">
+
+      <option name="playstation" value="playstation">Playstation
+      </option>
+      <option name="xbox" value="xbox">Xbox
+      </option>
+      <option name="nintendo-switch" value="nintendo-switch">Nintendo Switch
+      </option>
+      <option selected name="pc" value="pc">PC  
+      </option>
+    </select>
+        
+    <p>Como avalia a classificação dos servidores PvP neste jogo?</p>
+    <input type="radio" name="avaliacao-servidor" value="excelente">Excelente
+    <input type="radio" name="avaliacao-servidor" value="muito-bom">Muito Bom
+    <input type="radio" name="avaliacao-servidor" value="bom">Bom
+    <input type="radio" name="avaliacao-servidor" value="razoavel">Razoável
+    <input type="radio" name="avaliacao-servidor" value="mau">Mau
+
+    <p>O que mais gosta neste jogo?</p>
+    <input type="checkbox" value="avaliacao-desempenho">Batalhas
+    <input type="checkbox"
+value="avaliacao-desempenho">Mundo Aberto
+    <input type="checkbox"
+value="avaliacao-desempenho">Modo História
+    <input type="checkbox"
+value="avaliacao-desempenho">Outro
+    <textarea maxlength="50"></textarea>
+
+    <p> Tem algum problema que queira declarar?</p>
+    <textarea maxlength="200"></textarea>
+    <p></p>
+    <button id="submit" type="submit">Submeter Questionário 
+    </button>
+
+
+
+
+  </form>
+</main>
+  </body>
+</html>
